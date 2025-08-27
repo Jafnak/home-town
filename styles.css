@@ -1,0 +1,69 @@
+.hero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url("images/kottakkunn-img.jpg");
+    background-size: cover;
+    width: 700px;
+    height: 380px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 8px 16px ;
+    border-radius: 16px;
+    color: green;
+    font-weight: bold;
+    text-align: center;
+    
+}
+.hero h1,.hero p{
+    background-color: beige;
+    
+}
+.activities{
+    display: flex;
+    flex-direction: row;
+    
+    align-items: center;
+    
+    justify-content: center;
+    background: #F1FAEE;
+}
+.act-img{
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+    
+
+    text-align: center;
+    width: 380px;
+    border-radius: 50%;
+}
+.image-r{
+    border-radius: 50%;
+}
+.guide-profile{
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    width: 400px;
+   border-bottom: 3px solid #1D3557;
+   background: #A8DADC;
+   
+   border-radius: 20px;
+}
+.img-content{
+     padding-left: 10px;
+     text-align: center;
+     padding-top: 10px;
+     
+  font-family: "Story Script", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+
+}
+.guide{
+    background: #F1FAEE;
+}
+
